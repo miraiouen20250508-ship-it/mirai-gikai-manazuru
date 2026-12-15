@@ -1,0 +1,1418 @@
+{
+  "fiscalYearLabel": "令和8年",
+  "yearOverview": "令和8年の真鶴町議会は、定例会4回・臨時会2回の計6会期。1月臨時会では水道料金値上げが賛成5・反対4の僅差で可決され、指定管理・義務教育学校建設・ハラスメント疑い事案（百条委員会）の3調査特別委員会が設置された。3月定例会では過去最大の一般会計当初予算（原案45億8,800万円）が修正動議で45億7,300万円に減額されて全員賛成で修正可決し、敬老祝金条例廃止案は否決、町長給与34％減額が可決された。6月定例会で指定管理調査特別委員会が報告のうえ廃止され、9月定例会では令和7年度決算7件をすべて認定し、百条委員会が町長のパワーハラスメントを認定する報告書を提出して廃止された。12月定例会では議員提案のハラスメント防止条例などが審議され、町長に対する問責決議と辞職勧告決議が可決された（12月15日時点で公式審議結果は未公表）。義務教育学校建設と公共施設再編、ハラスメント問題への対応が年間を通じた大きな論点だった。",
+  "sessions": [
+    {
+      "id": "2026-01-extra1",
+      "name": "令和8年第1回臨時会（1月）",
+      "type": "臨時会",
+      "startDate": "2026-01-19",
+      "endDate": "2026-01-19",
+      "status": "held",
+      "overview": "過疎地域持続的発展計画の策定、水道料金値上げを伴う給水条例改正（賛成5・反対4）、一般会計補正予算のほか、指定管理運用状況・義務教育学校建設・ハラスメント疑い事案（地方自治法100条調査）の3つの調査特別委員会設置決議を可決した。",
+      "notes": "議会だより第91号の審議結果表に基づく。同意第1号の賛否数はPDF抽出が不鮮明なため未記載。議案第3号の補正額は抽出が崩れており未記載。議員個人別の賛否は表の抽出順序の反転リスクがあるため、賛否数のみを記載し個人名への対応付けは未検証（以下全会期共通）。",
+      "bills": [
+        {
+          "id": "2026-01-extra1-1",
+          "number": "同意第1号",
+          "title": "教育委員会委員の任命について",
+          "result": "同意",
+          "detailStatus": "pending",
+          "summary": "教育委員の辞職に伴う後任の任命への同意。",
+          "sourceUrl": "https://www.town.manazuru.kanagawa.jp/material/files/group/38/gikaidayori91.pdf"
+        },
+        {
+          "id": "2026-01-extra1-2",
+          "number": "議案第1号",
+          "title": "真鶴町過疎地域持続的発展計画について",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "賛成9・反対0（議長を除く9人、議会だより・審議結果表）",
+          "summary": "令和8年度から令和12年度までの過疎地域持続的発展計画を策定するもの。",
+          "sourceUrl": "https://www.town.manazuru.kanagawa.jp/material/files/group/38/gikaidayori91.pdf"
+        },
+        {
+          "id": "2026-01-extra1-3",
+          "number": "議案第2号",
+          "title": "真鶴町水道事業給水条例の一部を改正する条例の制定について",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "賛成5・反対4（議長を除く9人、議会だより・審議結果表）",
+          "summary": "水道料金を値上げする条例改正。収支バランスの低下の解消と施設の改築・更新資金の確保が理由とされた。",
+          "discussion": "値上げ幅、町民生活への影響、減免措置などが討論の論点となり、賛成5・反対4の僅差で可決された（議会だより第91号）。",
+          "sourceUrl": "https://www.town.manazuru.kanagawa.jp/material/files/group/38/gikaidayori91.pdf"
+        },
+        {
+          "id": "2026-01-extra1-4",
+          "number": "議案第3号",
+          "title": "令和7年度真鶴町一般会計補正予算（第5号）",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "賛成9・反対0（議長を除く9人、議会だより・審議結果表）",
+          "summary": "令和7年度一般会計の補正予算。補正額は議会だよりPDF抽出が崩れているため未記載。",
+          "sourceUrl": "https://www.town.manazuru.kanagawa.jp/material/files/group/38/gikaidayori91.pdf"
+        },
+        {
+          "id": "2026-01-extra1-5",
+          "number": "発議第1号",
+          "title": "真鶴町指定管理運用状況調査特別委員会設置に関する決議について",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "賛成9・反対0（議長を除く9人、議会だより・審議結果表）",
+          "summary": "指定管理の運用状況を調査する特別委員会を設置する決議。6月定例会で調査結果報告と廃止決議がなされた。",
+          "sourceUrl": "https://www.town.manazuru.kanagawa.jp/material/files/group/38/gikaidayori91.pdf"
+        },
+        {
+          "id": "2026-01-extra1-6",
+          "number": "発議第2号",
+          "title": "真鶴町義務教育学校建設調査特別委員会設置に関する決議について",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "賛成9・反対0（議長を除く9人、議会だより・審議結果表）",
+          "summary": "義務教育学校（小中一貫校）建設を調査する特別委員会を設置する決議。",
+          "sourceUrl": "https://www.town.manazuru.kanagawa.jp/material/files/group/38/gikaidayori91.pdf"
+        },
+        {
+          "id": "2026-01-extra1-7",
+          "number": "発議第3号",
+          "title": "真鶴町におけるハラスメント疑い事案の調査に関する決議について",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "賛成8・反対1（議長を除く9人、議会だより・審議結果表）",
+          "summary": "地方自治法100条に基づく調査特別委員会（百条委員会、委員5人）を設置する決議。9月18日に調査結果報告書が提出され、町長のパワーハラスメントを認定する内容だった。",
+          "sourceUrl": "https://www.town.manazuru.kanagawa.jp/material/files/group/38/gikaidayori91.pdf"
+        }
+      ],
+      "questions": [],
+      "sourceUrls": [
+        "https://www.town.manazuru.kanagawa.jp/event/2808.html",
+        "https://www.town.manazuru.kanagawa.jp/material/files/group/38/gikaidayori91.pdf",
+        "https://www.town.manazuru.kanagawa.jp/chosei_gikai/gikai/2266.html"
+      ]
+    },
+    {
+      "id": "2026-03-regular1",
+      "name": "令和8年第2回定例会（3月）",
+      "type": "定例会",
+      "startDate": "2026-02-25",
+      "endDate": "2026-03-13",
+      "status": "held",
+      "overview": "令和8年度当初予算を審議。一般会計は原案45億8,800万円（過去最大）から修正動議で45億7,300万円に減額して全員賛成で修正可決し、附帯決議も可決。敬老祝金条例廃止案は賛成1・反対8で否決。町長給与34％減額（水道料金平均改定率相当）は賛成6・反対3で可決。教育長任命同意は賛成6・反対3。",
+      "notes": "記者発表の予定では最終日3月12日だったが、議会だより第91号の審議結果表では会期は2月25日〜3月13日。同意第1・3号は当初の2月25日議事日程になく追加分とみられる。議案第19〜30号の各金額は議会だよりPDF抽出が崩れているため、公式当初予算資料で確認できた一般会計総額以外は未記載。同意案件の氏名は抽出が不鮮明なため未記載。 一般質問は公式通告一覧表の通告項目のみ収録し、答弁要旨は未収録（議会だよりは縦書きPDFの抽出が崩れ、会議録・回答書の答弁本文を正確性を確認できる形で取得できなかったため）。",
+      "bills": [
+        {
+          "id": "2026-03-regular1-1",
+          "number": "同意第1号",
+          "title": "教育委員会委員の任命について",
+          "result": "同意",
+          "detailStatus": "pending",
+          "vote": "賛成7・反対2（議長を除く9人、議会だより・審議結果表）",
+          "sourceUrl": "https://www.town.manazuru.kanagawa.jp/material/files/group/38/gikaidayori91.pdf"
+        },
+        {
+          "id": "2026-03-regular1-2",
+          "number": "同意第2号",
+          "title": "教育委員会委員の任命について",
+          "result": "同意",
+          "detailStatus": "pending",
+          "vote": "賛成9・反対0（議長を除く9人、議会だより・審議結果表）",
+          "sourceUrl": "https://www.town.manazuru.kanagawa.jp/material/files/group/38/gikaidayori91.pdf"
+        },
+        {
+          "id": "2026-03-regular1-3",
+          "number": "同意第3号",
+          "title": "真鶴町教育委員会教育長の任命について",
+          "result": "同意",
+          "detailStatus": "pending",
+          "vote": "賛成6・反対3（議長を除く9人、議会だより・審議結果表）",
+          "summary": "教育長の任命への同意。",
+          "sourceUrl": "https://www.town.manazuru.kanagawa.jp/material/files/group/38/gikaidayori91.pdf"
+        },
+        {
+          "id": "2026-03-regular1-4",
+          "number": "承認第1号",
+          "title": "専決処分の承認を求めることについて（令和7年度真鶴町一般会計補正予算（第6号））",
+          "result": "承認",
+          "detailStatus": "pending",
+          "vote": "賛成9・反対0（議長を除く9人、議会だより・審議結果表）",
+          "summary": "2026年2月8日執行の衆議院議員総選挙・最高裁判所裁判官国民審査の経費を専決処分したことへの承認。",
+          "sourceUrl": "https://www.town.manazuru.kanagawa.jp/material/files/group/38/gikaidayori91.pdf"
+        },
+        {
+          "id": "2026-03-regular1-5",
+          "number": "議案第4号",
+          "title": "町道路線の廃止について",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "賛成9・反対0（議長を除く9人、議会だより・審議結果表）",
+          "sourceUrl": "https://www.town.manazuru.kanagawa.jp/material/files/group/38/gikaidayori91.pdf"
+        },
+        {
+          "id": "2026-03-regular1-6",
+          "number": "議案第5号",
+          "title": "真鶴町犯罪被害者等支援条例の制定について",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "賛成9・反対0（議長を除く9人、議会だより・審議結果表）",
+          "summary": "犯罪被害者等への支援に関する条例を新たに制定するもの。",
+          "sourceUrl": "https://www.town.manazuru.kanagawa.jp/material/files/group/38/gikaidayori91.pdf"
+        },
+        {
+          "id": "2026-03-regular1-7",
+          "number": "議案第6号",
+          "title": "真鶴町敬老祝金条例を廃止する条例の制定について",
+          "result": "否決",
+          "detailStatus": "pending",
+          "vote": "賛成1・反対8（議長を除く9人、議会だより・審議結果表）",
+          "summary": "特定年齢への敬老祝金から、住民登録のある高齢者への幅広い支援へ切り替えるため条例を廃止する提案。",
+          "discussion": "総務経済常任委員会への付託動議を経て採決され、賛成1・反対8で否決された（議会だより第91号）。",
+          "sourceUrl": "https://www.town.manazuru.kanagawa.jp/material/files/group/38/gikaidayori91.pdf"
+        },
+        {
+          "id": "2026-03-regular1-8",
+          "number": "議案第7号",
+          "title": "真鶴産業活性化センター条例を廃止する条例の制定について",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "賛成9・反対0（議長を除く9人、議会だより・審議結果表）",
+          "summary": "行政財産として管理する必要がなくなったため条例を廃止するもの。",
+          "sourceUrl": "https://www.town.manazuru.kanagawa.jp/material/files/group/38/gikaidayori91.pdf"
+        },
+        {
+          "id": "2026-03-regular1-9",
+          "number": "議案第8号",
+          "title": "真鶴町課等設置条例の一部を改正する条例の制定について",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "賛成9・反対0（議長を除く9人、議会だより・審議結果表）",
+          "summary": "組織再編に伴う課等設置条例の改正。修正動議を経て、修正部分・修正箇所以外の部分とも全員賛成で可決。",
+          "discussion": "健康こども課と保険福祉課の統合、税務町民課、町長室の廃止などが質疑の論点となった（議会だより第91号）。",
+          "sourceUrl": "https://www.town.manazuru.kanagawa.jp/material/files/group/38/gikaidayori91.pdf"
+        },
+        {
+          "id": "2026-03-regular1-10",
+          "number": "議案第9号",
+          "title": "真鶴町常勤特別職職員の給与及び旅費に関する条例の一部を改正する条例の制定について",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "賛成6・反対3（議長を除く9人、議会だより・審議結果表）",
+          "summary": "町長の給料について、水道料金の平均改定率に相当する34％の減額措置を行う条例改正。",
+          "sourceUrl": "https://www.town.manazuru.kanagawa.jp/material/files/group/38/gikaidayori91.pdf"
+        },
+        {
+          "id": "2026-03-regular1-11",
+          "number": "議案第10号",
+          "title": "真鶴町職員の給与に関する条例の一部を改正する条例の制定について",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "賛成9・反対0（議長を除く9人、議会だより・審議結果表）",
+          "summary": "人事院勧告に準拠した職員給与条例の改正。",
+          "sourceUrl": "https://www.town.manazuru.kanagawa.jp/material/files/group/38/gikaidayori91.pdf"
+        },
+        {
+          "id": "2026-03-regular1-12",
+          "number": "議案第11号",
+          "title": "真鶴町手数料条例の一部を改正する条例の制定について",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "賛成8・反対1（議長を除く9人、議会だより・審議結果表）",
+          "summary": "個人番号を利用した多機能端末機による証明書発行手数料等の見直し。",
+          "sourceUrl": "https://www.town.manazuru.kanagawa.jp/material/files/group/38/gikaidayori91.pdf"
+        },
+        {
+          "id": "2026-03-regular1-13",
+          "number": "議案第12号",
+          "title": "真鶴町立中川一政美術館条例の一部を改正する条例の制定について",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "賛成9・反対0（議長を除く9人、議会だより・審議結果表）",
+          "summary": "入館料を変更する条例改正。",
+          "sourceUrl": "https://www.town.manazuru.kanagawa.jp/material/files/group/38/gikaidayori91.pdf"
+        },
+        {
+          "id": "2026-03-regular1-14",
+          "number": "議案第13号",
+          "title": "真鶴町特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例の制定について",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "賛成9・反対0（議長を除く9人、議会だより・審議結果表）",
+          "sourceUrl": "https://www.town.manazuru.kanagawa.jp/material/files/group/38/gikaidayori91.pdf"
+        },
+        {
+          "id": "2026-03-regular1-15",
+          "number": "議案第14号",
+          "title": "真鶴町家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例の制定について",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "賛成9・反対0（議長を除く9人、議会だより・審議結果表）",
+          "sourceUrl": "https://www.town.manazuru.kanagawa.jp/material/files/group/38/gikaidayori91.pdf"
+        },
+        {
+          "id": "2026-03-regular1-16",
+          "number": "議案第15号",
+          "title": "真鶴町放課後児童健全育成事業の設備及び運営に関する基準を定める条例の一部を改正する条例の制定について",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "賛成8・反対1（議長を除く9人、議会だより・審議結果表）",
+          "sourceUrl": "https://www.town.manazuru.kanagawa.jp/material/files/group/38/gikaidayori91.pdf"
+        },
+        {
+          "id": "2026-03-regular1-17",
+          "number": "議案第16号",
+          "title": "真鶴町国民健康保険税条例の一部を改正する条例の制定について",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "賛成8・反対1（議長を除く9人、議会だより・審議結果表）",
+          "summary": "子ども・子育て支援法等の改正に伴う国民健康保険税条例の改正。",
+          "sourceUrl": "https://www.town.manazuru.kanagawa.jp/material/files/group/38/gikaidayori91.pdf"
+        },
+        {
+          "id": "2026-03-regular1-18",
+          "number": "議案第17号",
+          "title": "真鶴町介護保険条例の一部を改正する条例の制定について",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "賛成8・反対1（議長を除く9人、議会だより・審議結果表）",
+          "summary": "介護保険法施行令の改正に対応する条例改正。",
+          "sourceUrl": "https://www.town.manazuru.kanagawa.jp/material/files/group/38/gikaidayori91.pdf"
+        },
+        {
+          "id": "2026-03-regular1-19",
+          "number": "議案第18号",
+          "title": "真鶴町消防団員等公務災害補償条例の一部を改正する条例の制定について",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "賛成9・反対0（議長を除く9人、議会だより・審議結果表）",
+          "sourceUrl": "https://www.town.manazuru.kanagawa.jp/material/files/group/38/gikaidayori91.pdf"
+        },
+        {
+          "id": "2026-03-regular1-20",
+          "number": "議案第19号",
+          "title": "令和7年度真鶴町一般会計補正予算（第7号）",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "賛成7・反対2（議長を除く9人、議会だより・審議結果表）",
+          "summary": "令和7年度一般会計の補正予算。金額は議会だよりPDF抽出が崩れているため未記載。",
+          "sourceUrl": "https://www.town.manazuru.kanagawa.jp/material/files/group/38/gikaidayori91.pdf"
+        },
+        {
+          "id": "2026-03-regular1-21",
+          "number": "議案第20号",
+          "title": "令和7年度真鶴町国民健康保険事業特別会計（事業勘定）補正予算（第3号）",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "賛成8・反対1（議長を除く9人、議会だより・審議結果表）",
+          "sourceUrl": "https://www.town.manazuru.kanagawa.jp/material/files/group/38/gikaidayori91.pdf"
+        },
+        {
+          "id": "2026-03-regular1-22",
+          "number": "議案第21号",
+          "title": "令和7年度真鶴町後期高齢者医療特別会計補正予算（第3号）",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "賛成8・反対1（議長を除く9人、議会だより・審議結果表）",
+          "sourceUrl": "https://www.town.manazuru.kanagawa.jp/material/files/group/38/gikaidayori91.pdf"
+        },
+        {
+          "id": "2026-03-regular1-23",
+          "number": "議案第22号",
+          "title": "令和7年度真鶴町水道事業会計補正予算（第3号）",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "賛成8・反対1（議長を除く9人、議会だより・審議結果表）",
+          "sourceUrl": "https://www.town.manazuru.kanagawa.jp/material/files/group/38/gikaidayori91.pdf"
+        },
+        {
+          "id": "2026-03-regular1-24",
+          "number": "議案第23号",
+          "title": "令和7年度真鶴町下水道事業会計補正予算（第3号）",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "賛成8・反対1（議長を除く9人、議会だより・審議結果表）",
+          "sourceUrl": "https://www.town.manazuru.kanagawa.jp/material/files/group/38/gikaidayori91.pdf"
+        },
+        {
+          "id": "2026-03-regular1-25",
+          "number": "議案第24号",
+          "title": "令和8年度真鶴町一般会計予算",
+          "result": "修正可決",
+          "detailStatus": "pending",
+          "vote": "賛成9・反対0（議長を除く9人、議会だより・審議結果表）",
+          "summary": "原案45億8,800万円（前年度比+10.58％、過去最大。全会計77億1,707万5千円）に対し、修正動議により総額45億7,300万円に減額して可決。役場機能移転推進事業1,806万3千円（情報センター真鶴1階への移転工事等）の削減が中心で、小学校プール修繕・夏休みプール開放経費等の追加も含む。",
+          "discussion": "修正動議・修正部分・修正箇所以外の各採決はいずれも全員賛成。義務教育学校建設費の抑制などが附帯決議（発議第1号）でも求められた（議会だより第91号特集、公式当初予算附属資料）。",
+          "sourceUrl": "https://www.town.manazuru.kanagawa.jp/material/files/group/38/gikaidayori91.pdf"
+        },
+        {
+          "id": "2026-03-regular1-26",
+          "number": "議案第25号",
+          "title": "令和8年度真鶴町国民健康保険事業特別会計（事業勘定）予算",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "賛成8・反対1（議長を除く9人、議会だより・審議結果表）",
+          "sourceUrl": "https://www.town.manazuru.kanagawa.jp/material/files/group/38/gikaidayori91.pdf"
+        },
+        {
+          "id": "2026-03-regular1-27",
+          "number": "議案第26号",
+          "title": "令和8年度真鶴町国民健康保険事業特別会計（施設勘定）予算",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "賛成9・反対0（議長を除く9人、議会だより・審議結果表）",
+          "sourceUrl": "https://www.town.manazuru.kanagawa.jp/material/files/group/38/gikaidayori91.pdf"
+        },
+        {
+          "id": "2026-03-regular1-28",
+          "number": "議案第27号",
+          "title": "令和8年度真鶴町介護保険事業特別会計予算",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "賛成8・反対1（議長を除く9人、議会だより・審議結果表）",
+          "sourceUrl": "https://www.town.manazuru.kanagawa.jp/material/files/group/38/gikaidayori91.pdf"
+        },
+        {
+          "id": "2026-03-regular1-29",
+          "number": "議案第28号",
+          "title": "令和8年度真鶴町後期高齢者医療特別会計予算",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "賛成8・反対1（議長を除く9人、議会だより・審議結果表）",
+          "sourceUrl": "https://www.town.manazuru.kanagawa.jp/material/files/group/38/gikaidayori91.pdf"
+        },
+        {
+          "id": "2026-03-regular1-30",
+          "number": "議案第29号",
+          "title": "令和8年度真鶴町水道事業会計予算",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "賛成8・反対1（議長を除く9人、議会だより・審議結果表）",
+          "sourceUrl": "https://www.town.manazuru.kanagawa.jp/material/files/group/38/gikaidayori91.pdf"
+        },
+        {
+          "id": "2026-03-regular1-31",
+          "number": "議案第30号",
+          "title": "令和8年度真鶴町下水道事業会計予算",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "賛成9・反対0（議長を除く9人、議会だより・審議結果表）",
+          "sourceUrl": "https://www.town.manazuru.kanagawa.jp/material/files/group/38/gikaidayori91.pdf"
+        },
+        {
+          "id": "2026-03-regular1-32",
+          "number": "発議第1号",
+          "title": "令和8年度真鶴町一般会計予算に対する附帯決議",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "賛成9・反対0（議長を除く9人、議会だより・審議結果表）",
+          "summary": "教育費の予算執行にあたり適切な処置・留意を求める附帯決議。義務教育学校建設費の抑制・面積削減の検討等が内容とされる。",
+          "sourceUrl": "https://www.town.manazuru.kanagawa.jp/material/files/group/38/gikaidayori91.pdf"
+        }
+      ],
+      "questions": [
+        {
+          "answerSummary": "",
+          "faction": "無会派",
+          "kind": "一般質問",
+          "member": "堀杏奈",
+          "sourceUrl": "https://www.town.manazuru.kanagawa.jp/material/files/group/38/2026_Mar_queations.pdf",
+          "topic": "防災行政無線の運用状況と周知の在り方について／子育て支援体制の充実に向けた進捗と今後の方向性について"
+        },
+        {
+          "answerSummary": "",
+          "faction": "無会派",
+          "kind": "一般質問",
+          "member": "村田知章",
+          "sourceUrl": "https://www.town.manazuru.kanagawa.jp/material/files/group/38/2026_Mar_queations.pdf",
+          "topic": "お林での取り組みについて／修繕されぬままの物について"
+        },
+        {
+          "answerSummary": "",
+          "faction": "無会派",
+          "kind": "一般質問",
+          "member": "山﨑佳奈",
+          "sourceUrl": "https://www.town.manazuru.kanagawa.jp/material/files/group/38/2026_Mar_queations.pdf",
+          "topic": "真鶴の教育と保育について"
+        },
+        {
+          "answerSummary": "",
+          "faction": "無会派",
+          "kind": "一般質問",
+          "member": "木村勇",
+          "sourceUrl": "https://www.town.manazuru.kanagawa.jp/material/files/group/38/2026_Mar_queations.pdf",
+          "topic": "選挙管理行政におけるコンプライアンスとガバナンス確立について／真鶴町役場における各種ハラスメントの防止等に関する規定の運用状況について／不正不当利得返納金について"
+        },
+        {
+          "answerSummary": "",
+          "faction": "無会派",
+          "kind": "一般質問",
+          "member": "齋藤伸子",
+          "sourceUrl": "https://www.town.manazuru.kanagawa.jp/material/files/group/38/2026_Mar_queations.pdf",
+          "topic": "情報センター1階の工事について／教育長人事に絡む、教育委員の辞職について"
+        }
+      ],
+      "sourceUrls": [
+        "https://www.town.manazuru.kanagawa.jp/event/2808.html",
+        "https://www.town.manazuru.kanagawa.jp/material/files/group/38/gikaidayori91.pdf",
+        "https://www.town.manazuru.kanagawa.jp/material/files/group/1/20260218kisha.pdf",
+        "https://www.town.manazuru.kanagawa.jp/material/files/group/1/2026031404.pdf"
+      ]
+    },
+    {
+      "id": "2026-04-extra2",
+      "name": "令和8年第3回臨時会（4月）",
+      "type": "臨時会",
+      "startDate": "2026-04-13",
+      "endDate": "2026-04-13",
+      "status": "held",
+      "overview": "税条例改正の専決処分承認と、令和8年度一般会計補正予算（第1号、4,138万4千円追加・総額46億1,438万4千円）を可決した。",
+      "notes": "議会だより第92号の審議結果表に基づく。議員派遣の件は議案等に数えていない。",
+      "bills": [
+        {
+          "id": "2026-04-extra2-1",
+          "number": "承認第2号",
+          "title": "専決処分の承認を求めることについて（真鶴町税条例の一部を改正する条例の制定について）",
+          "result": "承認",
+          "detailStatus": "pending",
+          "vote": "賛成9・反対0（議長を除く9人、議会だより・審議結果表）",
+          "summary": "地方税法及び地方消費税法の一部改正に伴う税条例改正（軽自動車税環境性能割の廃止等）を専決処分したことへの承認。",
+          "sourceUrl": "https://www.town.manazuru.kanagawa.jp/material/files/group/38/gikaidayori92.pdf"
+        },
+        {
+          "id": "2026-04-extra2-2",
+          "number": "議案第31号",
+          "title": "令和8年度真鶴町一般会計補正予算（第1号）",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "賛成8・反対1（議長を除く9人、議会だより・審議結果表）",
+          "summary": "歳入歳出に4,138万4千円を追加し、総額46億1,438万4千円とする補正予算。",
+          "sourceUrl": "https://www.town.manazuru.kanagawa.jp/material/files/group/38/gikaidayori92.pdf"
+        }
+      ],
+      "questions": [],
+      "sourceUrls": [
+        "https://www.town.manazuru.kanagawa.jp/event/2808.html",
+        "https://www.town.manazuru.kanagawa.jp/material/files/group/38/gikaidayori92.pdf"
+      ]
+    },
+    {
+      "id": "2026-06-regular2",
+      "name": "令和8年第4回定例会（6月）",
+      "type": "定例会",
+      "startDate": "2026-06-04",
+      "endDate": "2026-06-12",
+      "status": "held",
+      "overview": "陳情2件はいずれも趣旨了承（賛成7・反対2）。農業委員会委員7人の任命同意、繰越計算書の報告3件、固定資産税課税免除条例改正、一般会計補正予算（第2号）を可決。指定管理運用状況調査特別委員会は調査結果報告のうえ廃止された。",
+      "notes": "当初6月3日初日の予定が台風6号接近で6月4日に変更（公式記者発表2026年6月1日）。議案第33号は議事日程・議会だよりの抽出では「第1号」と出るが、公式議案本体は補正予算（第2号）。同意第4〜10号の個別氏名は未確認。 一般質問は公式通告一覧表の通告項目のみ収録し、答弁要旨は未収録（議会だよりは縦書きPDFの抽出が崩れ、会議録・回答書の答弁本文を正確性を確認できる形で取得できなかったため）。",
+      "bills": [
+        {
+          "id": "2026-06-regular2-1",
+          "number": "陳情第1号",
+          "title": "豊かな学びの実現・教職員定数改善をはかるための2027年度政府予算に係る意見書提出を求める陳情について",
+          "result": "趣旨了承",
+          "detailStatus": "pending",
+          "vote": "賛成7・反対2（議長を除く9人、議会だより・審議結果表）",
+          "sourceUrl": "https://www.town.manazuru.kanagawa.jp/material/files/group/38/gikaidayori92.pdf"
+        },
+        {
+          "id": "2026-06-regular2-2",
+          "number": "陳情第2号",
+          "title": "地方財政の充実・強化を求める意見書を国に提出することを求める陳情書",
+          "result": "趣旨了承",
+          "detailStatus": "pending",
+          "vote": "賛成7・反対2（議長を除く9人、議会だより・審議結果表）",
+          "sourceUrl": "https://www.town.manazuru.kanagawa.jp/material/files/group/38/gikaidayori92.pdf"
+        },
+        {
+          "id": "2026-06-regular2-3",
+          "number": "同意第4号",
+          "title": "真鶴町農業委員会委員の任命について",
+          "result": "同意",
+          "detailStatus": "pending",
+          "vote": "賛成9・反対0（議長を除く9人、議会だより・審議結果表）",
+          "summary": "農業委員会委員の任命への同意（7件のうちの1件。個別氏名は未確認）。",
+          "sourceUrl": "https://www.town.manazuru.kanagawa.jp/material/files/group/38/gikaidayori92.pdf"
+        },
+        {
+          "id": "2026-06-regular2-4",
+          "number": "同意第5号",
+          "title": "真鶴町農業委員会委員の任命について",
+          "result": "同意",
+          "detailStatus": "pending",
+          "vote": "賛成9・反対0（議長を除く9人、議会だより・審議結果表）",
+          "summary": "農業委員会委員の任命への同意（7件のうちの1件。個別氏名は未確認）。",
+          "sourceUrl": "https://www.town.manazuru.kanagawa.jp/material/files/group/38/gikaidayori92.pdf"
+        },
+        {
+          "id": "2026-06-regular2-5",
+          "number": "同意第6号",
+          "title": "真鶴町農業委員会委員の任命について",
+          "result": "同意",
+          "detailStatus": "pending",
+          "vote": "賛成9・反対0（議長を除く9人、議会だより・審議結果表）",
+          "summary": "農業委員会委員の任命への同意（7件のうちの1件。個別氏名は未確認）。",
+          "sourceUrl": "https://www.town.manazuru.kanagawa.jp/material/files/group/38/gikaidayori92.pdf"
+        },
+        {
+          "id": "2026-06-regular2-6",
+          "number": "同意第7号",
+          "title": "真鶴町農業委員会委員の任命について",
+          "result": "同意",
+          "detailStatus": "pending",
+          "vote": "賛成9・反対0（議長を除く9人、議会だより・審議結果表）",
+          "summary": "農業委員会委員の任命への同意（7件のうちの1件。個別氏名は未確認）。",
+          "sourceUrl": "https://www.town.manazuru.kanagawa.jp/material/files/group/38/gikaidayori92.pdf"
+        },
+        {
+          "id": "2026-06-regular2-7",
+          "number": "同意第8号",
+          "title": "真鶴町農業委員会委員の任命について",
+          "result": "同意",
+          "detailStatus": "pending",
+          "vote": "賛成9・反対0（議長を除く9人、議会だより・審議結果表）",
+          "summary": "農業委員会委員の任命への同意（7件のうちの1件。個別氏名は未確認）。",
+          "sourceUrl": "https://www.town.manazuru.kanagawa.jp/material/files/group/38/gikaidayori92.pdf"
+        },
+        {
+          "id": "2026-06-regular2-8",
+          "number": "同意第9号",
+          "title": "真鶴町農業委員会委員の任命について",
+          "result": "同意",
+          "detailStatus": "pending",
+          "vote": "賛成9・反対0（議長を除く9人、議会だより・審議結果表）",
+          "summary": "農業委員会委員の任命への同意（7件のうちの1件。個別氏名は未確認）。",
+          "sourceUrl": "https://www.town.manazuru.kanagawa.jp/material/files/group/38/gikaidayori92.pdf"
+        },
+        {
+          "id": "2026-06-regular2-9",
+          "number": "同意第10号",
+          "title": "真鶴町農業委員会委員の任命について",
+          "result": "同意",
+          "detailStatus": "pending",
+          "vote": "賛成9・反対0（議長を除く9人、議会だより・審議結果表）",
+          "summary": "農業委員会委員の任命への同意（7件のうちの1件。個別氏名は未確認）。",
+          "sourceUrl": "https://www.town.manazuru.kanagawa.jp/material/files/group/38/gikaidayori92.pdf"
+        },
+        {
+          "id": "2026-06-regular2-10",
+          "number": "報告第1号",
+          "title": "令和7年度真鶴町一般会計予算繰越明許費繰越計算書の報告について",
+          "result": "報告",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.manazuru.kanagawa.jp/material/files/group/38/gikaidayori92.pdf"
+        },
+        {
+          "id": "2026-06-regular2-11",
+          "number": "報告第2号",
+          "title": "令和7年度真鶴町一般会計予算事故繰越し繰越計算書の報告について",
+          "result": "報告",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.manazuru.kanagawa.jp/material/files/group/38/gikaidayori92.pdf"
+        },
+        {
+          "id": "2026-06-regular2-12",
+          "number": "報告第3号",
+          "title": "令和7年度真鶴町下水道事業会計予算繰越計算書の報告について",
+          "result": "報告",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.manazuru.kanagawa.jp/material/files/group/38/gikaidayori92.pdf"
+        },
+        {
+          "id": "2026-06-regular2-13",
+          "number": "議案第32号",
+          "title": "真鶴町過疎地域の持続的発展の支援に関する固定資産税の課税免除に関する条例の一部を改正する条例の制定について",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "賛成9・反対0（議長を除く9人、議会だより・審議結果表）",
+          "sourceUrl": "https://www.town.manazuru.kanagawa.jp/material/files/group/38/gikaidayori92.pdf"
+        },
+        {
+          "id": "2026-06-regular2-14",
+          "number": "議案第33号",
+          "title": "令和8年度真鶴町一般会計補正予算（第2号）",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "賛成9・反対0（議長を除く9人、議会だより・審議結果表）",
+          "summary": "542万7千円を追加し、総額46億1,981万1千円とする補正予算（公式議案PDFで確認）。",
+          "sourceUrl": "https://www.town.manazuru.kanagawa.jp/material/files/group/30/R8_2hosei.pdf"
+        },
+        {
+          "id": "2026-06-regular2-15",
+          "number": "発委第1号",
+          "title": "真鶴町指定管理運用状況調査特別委員会廃止に関する決議について",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "賛成9・反対0（議長を除く9人、議会だより・審議結果表）",
+          "summary": "1月臨時会で設置した指定管理運用状況調査特別委員会について、6月12日に調査結果報告書を提出し廃止する決議。同日にハラスメント調査特別委員会の中間報告もあった（報告のため議案等には数えていない）。",
+          "sourceUrl": "https://www.town.manazuru.kanagawa.jp/material/files/group/38/gikaidayori92.pdf"
+        }
+      ],
+      "questions": [
+        {
+          "answerSummary": "",
+          "faction": "無会派",
+          "kind": "一般質問",
+          "member": "村田知章",
+          "sourceUrl": "https://www.town.manazuru.kanagawa.jp/material/files/group/38/questions_Jun_2026.pdf",
+          "topic": "わんわんパトロールの導入について"
+        },
+        {
+          "answerSummary": "",
+          "faction": "無会派",
+          "kind": "一般質問",
+          "member": "堀杏奈",
+          "sourceUrl": "https://www.town.manazuru.kanagawa.jp/material/files/group/38/questions_Jun_2026.pdf",
+          "topic": "学校建設、庁舎のあり方及び公共施設再編における合意形成について"
+        },
+        {
+          "answerSummary": "",
+          "faction": "無会派",
+          "kind": "一般質問",
+          "member": "山﨑佳奈",
+          "sourceUrl": "https://www.town.manazuru.kanagawa.jp/material/files/group/38/questions_Jun_2026.pdf",
+          "topic": "ゴミの排出量について／こどもの居場所について"
+        },
+        {
+          "answerSummary": "",
+          "faction": "無会派",
+          "kind": "一般質問",
+          "member": "齋藤伸子",
+          "sourceUrl": "https://www.town.manazuru.kanagawa.jp/material/files/group/38/questions_Jun_2026.pdf",
+          "topic": "「ひとり暮らし緊急通報システム」の改善と加齢性難聴者への補聴器購入助成を／「真鶴町公共施設等総合管理計画」改定案について"
+        },
+        {
+          "answerSummary": "",
+          "faction": "無会派",
+          "kind": "一般質問",
+          "member": "木村勇",
+          "sourceUrl": "https://www.town.manazuru.kanagawa.jp/material/files/group/38/questions_Jun_2026.pdf",
+          "topic": "任期満了の節目を前に選挙管理委員会委員長の選挙管理行政におけるコンプライアンスとガバナンスの認識をただす／真鶴町役場の働きやすい職場づくりに期待して"
+        },
+        {
+          "answerSummary": "",
+          "faction": "無会派",
+          "kind": "一般質問",
+          "member": "加藤龍",
+          "sourceUrl": "https://www.town.manazuru.kanagawa.jp/material/files/group/38/questions_Jun_2026.pdf",
+          "topic": "真鶴町における法定外税の検討について／真鶴町における「こども誰でも通園制度」の利用実績について"
+        }
+      ],
+      "sourceUrls": [
+        "https://www.town.manazuru.kanagawa.jp/event/2808.html",
+        "https://www.town.manazuru.kanagawa.jp/material/files/group/38/gikaidayori92.pdf",
+        "https://www.town.manazuru.kanagawa.jp/material/files/group/1/20260601ki.pdf"
+      ]
+    },
+    {
+      "id": "2026-09-regular3",
+      "name": "令和8年第5回定例会（9月）",
+      "type": "定例会",
+      "startDate": "2026-09-02",
+      "endDate": "2026-09-18",
+      "status": "held",
+      "overview": "令和7年度決算7件をすべて認定（不認定なし）。一般会計補正予算（第3号、2億7,661万3千円追加・総額48億9,642万4千円）は賛成6・反対3で可決。豪雨災害の上下水道復旧に関する請願は賛成5・反対4で採択。ハラスメント疑い事案調査特別委員会（百条委員会）は調査結果報告書（町長のパワーハラスメント認定）を提出して廃止された。",
+      "notes": "公式「令和8年9月定例会 審議結果」PDFに基づく。議員個人別の賛否は抽出順序の反転リスクがあるため賛否数のみ記載。 一般質問は公式通告一覧表の通告項目のみ収録し、答弁要旨は未収録（議会だよりは縦書きPDFの抽出が崩れ、会議録・回答書の答弁本文を正確性を確認できる形で取得できなかったため）。",
+      "bills": [
+        {
+          "id": "2026-09-regular3-1",
+          "number": "同意第11号",
+          "title": "教育委員会委員の任命について",
+          "result": "同意",
+          "detailStatus": "pending",
+          "vote": "賛成9・反対0（議長を除く9人、議会だより・審議結果表）",
+          "summary": "任期満了に伴う再任への同意。",
+          "sourceUrl": "https://www.town.manazuru.kanagawa.jp/material/files/group/38/result_of_Sep_2026.pdf"
+        },
+        {
+          "id": "2026-09-regular3-2",
+          "number": "議案第34号",
+          "title": "真鶴町消防団員等公務災害補償条例の一部を改正する条例の制定について",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "賛成9・反対0（議長を除く9人、議会だより・審議結果表）",
+          "sourceUrl": "https://www.town.manazuru.kanagawa.jp/material/files/group/38/result_of_Sep_2026.pdf"
+        },
+        {
+          "id": "2026-09-regular3-3",
+          "number": "議案第35号",
+          "title": "真鶴町印鑑条例の一部を改正する条例の制定について",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "賛成9・反対0（議長を除く9人、議会だより・審議結果表）",
+          "summary": "出入国管理及び難民認定法等の改正に伴う印鑑条例の改正。",
+          "sourceUrl": "https://www.town.manazuru.kanagawa.jp/material/files/group/38/result_of_Sep_2026.pdf"
+        },
+        {
+          "id": "2026-09-regular3-4",
+          "number": "議案第36号",
+          "title": "真鶴町特別職の職員中非常勤の職員の報酬及び費用弁償に関する条例の一部を改正する条例の制定について",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "賛成9・反対0（議長を除く9人、議会だより・審議結果表）",
+          "summary": "義務教育学校開校推進委員会専門部会に学識経験者を委嘱するための条例改正。",
+          "sourceUrl": "https://www.town.manazuru.kanagawa.jp/material/files/group/38/result_of_Sep_2026.pdf"
+        },
+        {
+          "id": "2026-09-regular3-5",
+          "number": "議案第37号",
+          "title": "真鶴町立の小中学校の設置に関する条例の一部を改正する条例の制定について",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "賛成9・反対0（議長を除く9人、議会だより・審議結果表）",
+          "summary": "義務教育学校建設に伴い中学校が小学校へ移転するための条例改正。",
+          "sourceUrl": "https://www.town.manazuru.kanagawa.jp/material/files/group/38/result_of_Sep_2026.pdf"
+        },
+        {
+          "id": "2026-09-regular3-6",
+          "number": "議案第38号",
+          "title": "真鶴町立幼稚園預かり保育料徴収条例の一部を改正する条例の制定について",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "賛成9・反対0（議長を除く9人、議会だより・審議結果表）",
+          "summary": "子ども・子育て支援法の施設利用費引き上げに伴う保育料改定。",
+          "sourceUrl": "https://www.town.manazuru.kanagawa.jp/material/files/group/38/result_of_Sep_2026.pdf"
+        },
+        {
+          "id": "2026-09-regular3-7",
+          "number": "議案第39号",
+          "title": "令和8年度真鶴町一般会計補正予算（第3号）",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "賛成6・反対3（議長を除く9人、議会だより・審議結果表）",
+          "summary": "2億7,661万3千円を追加し、総額48億9,642万4千円とする補正予算。",
+          "sourceUrl": "https://www.town.manazuru.kanagawa.jp/material/files/group/38/result_of_Sep_2026.pdf"
+        },
+        {
+          "id": "2026-09-regular3-8",
+          "number": "議案第40号",
+          "title": "令和8年度真鶴町国民健康保険事業特別会計（事業勘定）補正予算（第1号）",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "賛成9・反対0（議長を除く9人、議会だより・審議結果表）",
+          "summary": "3,665万6千円追加、総額10億5,640万5千円。",
+          "sourceUrl": "https://www.town.manazuru.kanagawa.jp/material/files/group/38/result_of_Sep_2026.pdf"
+        },
+        {
+          "id": "2026-09-regular3-9",
+          "number": "議案第41号",
+          "title": "令和8年度真鶴町国民健康保険事業特別会計（施設勘定）補正予算（第1号）",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "賛成9・反対0（議長を除く9人、議会だより・審議結果表）",
+          "summary": "29万9千円追加、総額9,341万円。",
+          "sourceUrl": "https://www.town.manazuru.kanagawa.jp/material/files/group/38/result_of_Sep_2026.pdf"
+        },
+        {
+          "id": "2026-09-regular3-10",
+          "number": "議案第42号",
+          "title": "令和8年度真鶴町介護保険事業特別会計補正予算（第1号）",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "賛成9・反対0（議長を除く9人、議会だより・審議結果表）",
+          "summary": "保険事業勘定5,538万2千円追加・総額10億9,693万1千円、介護サービス勘定54万4千円追加・総額378万3千円。",
+          "sourceUrl": "https://www.town.manazuru.kanagawa.jp/material/files/group/38/result_of_Sep_2026.pdf"
+        },
+        {
+          "id": "2026-09-regular3-11",
+          "number": "議案第43号",
+          "title": "令和8年度真鶴町後期高齢者医療特別会計補正予算（第1号）",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "賛成9・反対0（議長を除く9人、議会だより・審議結果表）",
+          "summary": "211万5千円追加、総額2億1,815万3千円。",
+          "sourceUrl": "https://www.town.manazuru.kanagawa.jp/material/files/group/38/result_of_Sep_2026.pdf"
+        },
+        {
+          "id": "2026-09-regular3-12",
+          "number": "議案第44号",
+          "title": "令和8年度真鶴町水道事業会計補正予算（第1号）",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "賛成9・反対0（議長を除く9人、議会だより・審議結果表）",
+          "summary": "収益的支出21万2千円追加・2億7,460万3千円、資本的支出12万8千円追加・6,036万8千円。",
+          "sourceUrl": "https://www.town.manazuru.kanagawa.jp/material/files/group/38/result_of_Sep_2026.pdf"
+        },
+        {
+          "id": "2026-09-regular3-13",
+          "number": "認定第1号",
+          "title": "決算の認定について（令和7年度真鶴町一般会計決算）",
+          "result": "認定",
+          "detailStatus": "pending",
+          "vote": "賛成8・反対1（議長を除く9人、議会だより・審議結果表）",
+          "summary": "令和7年度一般会計決算の認定。",
+          "sourceUrl": "https://www.town.manazuru.kanagawa.jp/material/files/group/38/result_of_Sep_2026.pdf"
+        },
+        {
+          "id": "2026-09-regular3-14",
+          "number": "認定第2号",
+          "title": "決算の認定について（令和7年度真鶴町国民健康保険事業特別会計（事業勘定）決算）",
+          "result": "認定",
+          "detailStatus": "pending",
+          "vote": "賛成8・反対1（議長を除く9人、議会だより・審議結果表）",
+          "sourceUrl": "https://www.town.manazuru.kanagawa.jp/material/files/group/38/result_of_Sep_2026.pdf"
+        },
+        {
+          "id": "2026-09-regular3-15",
+          "number": "認定第3号",
+          "title": "決算の認定について（令和7年度真鶴町国民健康保険事業特別会計（施設勘定）決算）",
+          "result": "認定",
+          "detailStatus": "pending",
+          "vote": "賛成9・反対0（議長を除く9人、議会だより・審議結果表）",
+          "sourceUrl": "https://www.town.manazuru.kanagawa.jp/material/files/group/38/result_of_Sep_2026.pdf"
+        },
+        {
+          "id": "2026-09-regular3-16",
+          "number": "認定第4号",
+          "title": "決算の認定について（令和7年度真鶴町介護保険事業特別会計決算）",
+          "result": "認定",
+          "detailStatus": "pending",
+          "vote": "賛成8・反対1（議長を除く9人、議会だより・審議結果表）",
+          "sourceUrl": "https://www.town.manazuru.kanagawa.jp/material/files/group/38/result_of_Sep_2026.pdf"
+        },
+        {
+          "id": "2026-09-regular3-17",
+          "number": "認定第5号",
+          "title": "決算の認定について（令和7年度真鶴町後期高齢者医療特別会計決算）",
+          "result": "認定",
+          "detailStatus": "pending",
+          "vote": "賛成8・反対1（議長を除く9人、議会だより・審議結果表）",
+          "sourceUrl": "https://www.town.manazuru.kanagawa.jp/material/files/group/38/result_of_Sep_2026.pdf"
+        },
+        {
+          "id": "2026-09-regular3-18",
+          "number": "認定第6号",
+          "title": "決算の認定について（令和7年度真鶴町水道事業会計決算）",
+          "result": "認定",
+          "detailStatus": "pending",
+          "vote": "賛成8・反対1（議長を除く9人、議会だより・審議結果表）",
+          "sourceUrl": "https://www.town.manazuru.kanagawa.jp/material/files/group/38/result_of_Sep_2026.pdf"
+        },
+        {
+          "id": "2026-09-regular3-19",
+          "number": "認定第7号",
+          "title": "決算の認定について（令和7年度真鶴町下水道事業会計決算）",
+          "result": "認定",
+          "detailStatus": "pending",
+          "vote": "賛成9・反対0（議長を除く9人、議会だより・審議結果表）",
+          "sourceUrl": "https://www.town.manazuru.kanagawa.jp/material/files/group/38/result_of_Sep_2026.pdf"
+        },
+        {
+          "id": "2026-09-regular3-20",
+          "number": "報告第4号",
+          "title": "専決処分の報告について（和解及び損害賠償額の決定）",
+          "result": "報告",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.manazuru.kanagawa.jp/material/files/group/38/result_of_Sep_2026.pdf"
+        },
+        {
+          "id": "2026-09-regular3-21",
+          "number": "報告第5号",
+          "title": "令和7年度決算に基づく真鶴町健全化判断比率について",
+          "result": "報告",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.manazuru.kanagawa.jp/material/files/group/38/result_of_Sep_2026.pdf"
+        },
+        {
+          "id": "2026-09-regular3-22",
+          "number": "報告第6号",
+          "title": "令和7年度決算に基づく真鶴町資金不足比率について",
+          "result": "報告",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.manazuru.kanagawa.jp/material/files/group/38/result_of_Sep_2026.pdf"
+        },
+        {
+          "id": "2026-09-regular3-23",
+          "number": "請願第1号",
+          "title": "令和7年陳情第1号「豪雨災害による上下水道破損復旧に関する陳情書」の復旧費用並びに今後の管理に対する責任の所在に関する請願書",
+          "result": "採択",
+          "detailStatus": "pending",
+          "vote": "賛成5・反対4（議長を除く9人、議会だより・審議結果表）",
+          "summary": "豪雨災害による上下水道破損の復旧費用と今後の管理に対する責任の所在に関する請願。賛成5・反対4の僅差で採択された。",
+          "sourceUrl": "https://www.town.manazuru.kanagawa.jp/material/files/group/38/result_of_Sep_2026.pdf"
+        },
+        {
+          "id": "2026-09-regular3-24",
+          "number": "発委第2号",
+          "title": "真鶴町におけるハラスメント疑い事案調査特別委員会廃止に関する決議",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "賛成9・反対0（議長を除く9人、議会だより・審議結果表）",
+          "summary": "9月18日に調査結果報告書を提出し、百条委員会を廃止する決議。報告書は町長のパワーハラスメントを認定する内容。",
+          "sourceUrl": "https://www.town.manazuru.kanagawa.jp/material/files/group/38/new_final_report_100.pdf"
+        },
+        {
+          "id": "2026-09-regular3-25",
+          "number": "発委第3号",
+          "title": "特別市の法制化反対を求める意見書について",
+          "result": "可決",
+          "detailStatus": "pending",
+          "vote": "賛成9・反対0（議長を除く9人、議会だより・審議結果表）",
+          "summary": "特別市の法制化に反対する意見書を提出するもの。",
+          "sourceUrl": "https://www.town.manazuru.kanagawa.jp/material/files/group/38/result_of_Sep_2026.pdf"
+        }
+      ],
+      "questions": [
+        {
+          "answerSummary": "",
+          "faction": "無会派",
+          "kind": "一般質問",
+          "member": "堀杏奈",
+          "sourceUrl": "https://www.town.manazuru.kanagawa.jp/material/files/group/38/questions_Sep_2026.pdf",
+          "topic": "全児童対策事業を安全かつ持続可能な事業とするための運営について"
+        },
+        {
+          "answerSummary": "",
+          "faction": "無会派",
+          "kind": "一般質問",
+          "member": "村田知章",
+          "sourceUrl": "https://www.town.manazuru.kanagawa.jp/material/files/group/38/questions_Sep_2026.pdf",
+          "topic": "遠藤貝類博物館の平日開館について／2027国際園芸博覧会について"
+        },
+        {
+          "answerSummary": "",
+          "faction": "無会派",
+          "kind": "一般質問",
+          "member": "山﨑佳奈",
+          "sourceUrl": "https://www.town.manazuru.kanagawa.jp/material/files/group/38/questions_Sep_2026.pdf",
+          "topic": "予防接種について"
+        },
+        {
+          "answerSummary": "",
+          "faction": "無会派",
+          "kind": "一般質問",
+          "member": "加藤龍",
+          "sourceUrl": "https://www.town.manazuru.kanagawa.jp/material/files/group/38/questions_Sep_2026.pdf",
+          "topic": "真鶴町における現在の職員定数条例と人員の現状について／背戸道の現状と道普請制度について"
+        },
+        {
+          "answerSummary": "",
+          "faction": "無会派",
+          "kind": "一般質問",
+          "member": "木村勇",
+          "sourceUrl": "https://www.town.manazuru.kanagawa.jp/material/files/group/38/questions_Sep_2026.pdf",
+          "topic": "公共施設の適正配置に向けた地方公会計の活用について／小中一貫校建設に係る総事業費と財源計画について"
+        },
+        {
+          "answerSummary": "",
+          "faction": "無会派",
+          "kind": "一般質問",
+          "member": "齋藤伸子",
+          "sourceUrl": "https://www.town.manazuru.kanagawa.jp/material/files/group/38/questions_Sep_2026.pdf",
+          "topic": "真鶴町の防災対策について"
+        }
+      ],
+      "sourceUrls": [
+        "https://www.town.manazuru.kanagawa.jp/event/2808.html",
+        "https://www.town.manazuru.kanagawa.jp/material/files/group/38/result_of_Sep_2026.pdf",
+        "https://www.town.manazuru.kanagawa.jp/material/files/group/38/gikaidayori93.pdf"
+      ]
+    },
+    {
+      "id": "2026-12-regular4",
+      "name": "令和8年第6回定例会（12月）",
+      "type": "定例会",
+      "startDate": "2026-11-25",
+      "endDate": "2026-12-04",
+      "status": "held",
+      "overview": "教育振興基金・コミュニティセンター条例の制定、課等設置条例改正、補正予算5件、議員提案のハラスメント防止条例・職員定数条例改正、選挙管理委員会委員等の選挙を審議。町長に対する問責決議と辞職勧告決議が可決され、公式決議ページに決議文が掲載されている。",
+      "notes": "2026年12月15日時点で公式審議結果PDF・議会だより第94号は未公表（議会だよりは第93号が最新）のため、決議2件を除く各議案の結果・賛否は「結果未公表」とした。議案第48号の件名、監査委員選任の正式番号、発委／発議の種別、陳情・報告の有無は公式議事日程PDF（11月25日・26日・12月4日分）での再確認が必要。監査委員選任が議案第48号であれば件数は1件減る。 一般質問は公式通告一覧表の通告項目のみ収録し、答弁要旨は未収録（議会だよりは縦書きPDFの抽出が崩れ、会議録・回答書の答弁本文を正確性を確認できる形で取得できなかったため）。",
+      "bills": [
+        {
+          "id": "2026-12-regular4-1",
+          "number": "諮問第1号",
+          "title": "人権擁護委員の推薦について",
+          "result": "結果未公表",
+          "detailStatus": "pending",
+          "summary": "人権擁護委員候補者の推薦に関する諮問。",
+          "sourceUrl": "https://www.town.manazuru.kanagawa.jp/event/2808.html"
+        },
+        {
+          "id": "2026-12-regular4-2",
+          "number": "同意（番号未確認）",
+          "title": "真鶴町監査委員の選任について",
+          "result": "結果未公表",
+          "detailStatus": "pending",
+          "summary": "公式記者発表（2026年11月18日）に初日の予定として記載。正式な番号は公式議事日程PDFで要確認（議案第48号の可能性を含め未確定）。",
+          "sourceUrl": "https://www.town.manazuru.kanagawa.jp/material/files/group/28/kishahappyou22.pdf"
+        },
+        {
+          "id": "2026-12-regular4-3",
+          "number": "議案第45号",
+          "title": "真鶴町教育振興基金条例の制定について",
+          "result": "結果未公表",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.manazuru.kanagawa.jp/event/2808.html"
+        },
+        {
+          "id": "2026-12-regular4-4",
+          "number": "議案第46号",
+          "title": "真鶴町コミュニティセンター条例の制定について",
+          "result": "結果未公表",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.manazuru.kanagawa.jp/event/2808.html"
+        },
+        {
+          "id": "2026-12-regular4-5",
+          "number": "議案第47号",
+          "title": "真鶴町課等設置条例の一部を改正する条例の制定について",
+          "result": "結果未公表",
+          "detailStatus": "pending",
+          "summary": "機構改革に伴う課等設置条例の改正。総務経済常任委員会が12月1日に審査したことが公式ページで確認できる。",
+          "sourceUrl": "https://www.town.manazuru.kanagawa.jp/event/2808.html"
+        },
+        {
+          "id": "2026-12-regular4-6",
+          "number": "議案第48号",
+          "title": "（件名未確認）",
+          "result": "結果未公表",
+          "detailStatus": "pending",
+          "summary": "12月4日の議事日程に掲載がなく、件名を公式資料で確認できていない。監査委員の選任案件の可能性があるが未確定のため、公式議事日程PDF（11月25日分）での確認が必要。",
+          "sourceUrl": "https://www.town.manazuru.kanagawa.jp/event/2808.html"
+        },
+        {
+          "id": "2026-12-regular4-7",
+          "number": "議案第49号",
+          "title": "真鶴町財政状況公表条例の一部を改正する条例の制定について",
+          "result": "結果未公表",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.manazuru.kanagawa.jp/event/2808.html"
+        },
+        {
+          "id": "2026-12-regular4-8",
+          "number": "議案第50号",
+          "title": "真鶴町地区コミュニティセンター条例の一部を改正する条例の制定について",
+          "result": "結果未公表",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.manazuru.kanagawa.jp/event/2808.html"
+        },
+        {
+          "id": "2026-12-regular4-9",
+          "number": "議案第51号",
+          "title": "真鶴町公営企業設置条例の一部を改正する条例の制定について",
+          "result": "結果未公表",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.manazuru.kanagawa.jp/event/2808.html"
+        },
+        {
+          "id": "2026-12-regular4-10",
+          "number": "議案第52号",
+          "title": "真鶴町水道事業条例の一部を改正する条例の制定について",
+          "result": "結果未公表",
+          "detailStatus": "pending",
+          "summary": "件名は公式議事日程の範囲で確認できたもので、正式表記は議事日程PDFで要確認。",
+          "sourceUrl": "https://www.town.manazuru.kanagawa.jp/event/2808.html"
+        },
+        {
+          "id": "2026-12-regular4-11",
+          "number": "議案第53号",
+          "title": "真鶴町下水道条例の一部を改正する条例の制定について",
+          "result": "結果未公表",
+          "detailStatus": "pending",
+          "summary": "件名は公式議事日程の範囲で確認できたもので、正式表記は議事日程PDFで要確認。",
+          "sourceUrl": "https://www.town.manazuru.kanagawa.jp/event/2808.html"
+        },
+        {
+          "id": "2026-12-regular4-12",
+          "number": "議案第54号",
+          "title": "令和8年度真鶴町一般会計補正予算（第4号）",
+          "result": "結果未公表",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.manazuru.kanagawa.jp/event/2808.html"
+        },
+        {
+          "id": "2026-12-regular4-13",
+          "number": "議案第55号",
+          "title": "令和8年度真鶴町国民健康保険事業特別会計（事業勘定）補正予算（第2号）",
+          "result": "結果未公表",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.manazuru.kanagawa.jp/event/2808.html"
+        },
+        {
+          "id": "2026-12-regular4-14",
+          "number": "議案第56号",
+          "title": "令和8年度真鶴町介護保険事業特別会計補正予算（第2号）",
+          "result": "結果未公表",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.manazuru.kanagawa.jp/event/2808.html"
+        },
+        {
+          "id": "2026-12-regular4-15",
+          "number": "議案第57号",
+          "title": "令和8年度真鶴町水道事業会計補正予算（第2号）",
+          "result": "結果未公表",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.manazuru.kanagawa.jp/event/2808.html"
+        },
+        {
+          "id": "2026-12-regular4-16",
+          "number": "議案第58号",
+          "title": "令和8年度真鶴町下水道事業会計補正予算（第1号）",
+          "result": "結果未公表",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.manazuru.kanagawa.jp/event/2808.html"
+        },
+        {
+          "id": "2026-12-regular4-17",
+          "number": "発議第4号",
+          "title": "真鶴町ハラスメント防止条例の制定について",
+          "result": "結果未公表",
+          "detailStatus": "pending",
+          "summary": "議員提案によるハラスメント防止条例の制定。百条委員会の調査結果を受けた動きとみられるが、提案理由の公式確認は未了。",
+          "sourceUrl": "https://www.town.manazuru.kanagawa.jp/event/2808.html"
+        },
+        {
+          "id": "2026-12-regular4-18",
+          "number": "発議第5号",
+          "title": "真鶴町職員定数条例の一部を改正する条例の制定について",
+          "result": "結果未公表",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.manazuru.kanagawa.jp/event/2808.html"
+        },
+        {
+          "id": "2026-12-regular4-19",
+          "number": "発委第4号",
+          "title": "真鶴町議会の個人情報の保護に関する条例の一部を改正する条例の制定について",
+          "result": "結果未公表",
+          "detailStatus": "pending",
+          "summary": "番号の種別（発委／発議）は公式議事日程PDFで要確認。",
+          "sourceUrl": "https://www.town.manazuru.kanagawa.jp/event/2808.html"
+        },
+        {
+          "id": "2026-12-regular4-20",
+          "number": "選挙",
+          "title": "選挙管理委員会委員の選挙について",
+          "result": "結果未公表",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.manazuru.kanagawa.jp/event/2808.html"
+        },
+        {
+          "id": "2026-12-regular4-21",
+          "number": "選挙",
+          "title": "選挙管理委員会委員補充員の選挙について",
+          "result": "結果未公表",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.manazuru.kanagawa.jp/event/2808.html"
+        },
+        {
+          "id": "2026-12-regular4-22",
+          "number": "決議（番号未確認）",
+          "title": "小林伸行真鶴町長に対する問責決議",
+          "result": "可決",
+          "detailStatus": "pending",
+          "summary": "公式「町議会における決議」ページに、令和8年第6回定例会（12月）で可決した決議文として掲載。賛否数は公式未確認。12月24日の議会全員協議会で問責決議への町長回答文が議題とされている。",
+          "sourceUrl": "https://www.town.manazuru.kanagawa.jp/chosei_gikai/gikai/2266.html"
+        },
+        {
+          "id": "2026-12-regular4-23",
+          "number": "決議（番号未確認）",
+          "title": "小林伸行真鶴町長に対する辞職勧告決議",
+          "result": "可決",
+          "detailStatus": "pending",
+          "summary": "公式「町議会における決議」ページに、令和8年第6回定例会（12月）で可決した決議文として掲載。賛否数は公式未確認。",
+          "sourceUrl": "https://www.town.manazuru.kanagawa.jp/chosei_gikai/gikai/2266.html"
+        }
+      ],
+      "questions": [
+        {
+          "answerSummary": "",
+          "faction": "無会派",
+          "kind": "一般質問",
+          "member": "堀杏奈",
+          "sourceUrl": "https://www.town.manazuru.kanagawa.jp/material/files/group/38/questions_Dec_2026.pdf",
+          "topic": "関係人口施策と地域留学生受入事業「まなとも」の今後について／身近な公園・広場の確保と今後のあり方について"
+        },
+        {
+          "answerSummary": "",
+          "faction": "無会派",
+          "kind": "一般質問",
+          "member": "村田知章",
+          "sourceUrl": "https://www.town.manazuru.kanagawa.jp/material/files/group/38/questions_Dec_2026.pdf",
+          "topic": "町長の公約について／公共施設の管理について"
+        },
+        {
+          "answerSummary": "",
+          "faction": "無会派",
+          "kind": "一般質問",
+          "member": "木村勇",
+          "sourceUrl": "https://www.town.manazuru.kanagawa.jp/material/files/group/38/questions_Dec_2026.pdf",
+          "topic": "未利用状態にある公共施設等の今後について"
+        },
+        {
+          "answerSummary": "",
+          "faction": "無会派",
+          "kind": "一般質問",
+          "member": "加藤龍",
+          "sourceUrl": "https://www.town.manazuru.kanagawa.jp/material/files/group/38/questions_Dec_2026.pdf",
+          "topic": "「真鶴町におけるハラスメント疑い事案調査特別委員会調査結果報告書」に対する受け止め、その後の対応について"
+        },
+        {
+          "answerSummary": "",
+          "faction": "無会派",
+          "kind": "一般質問",
+          "member": "齋藤伸子",
+          "sourceUrl": "https://www.town.manazuru.kanagawa.jp/material/files/group/38/questions_Dec_2026.pdf",
+          "topic": "旧民俗資料館（旧土屋邸）のこれからについて／地域活動支援センター「ひまわりの家」の存続について"
+        },
+        {
+          "answerSummary": "",
+          "faction": "無会派",
+          "kind": "一般質問",
+          "member": "山﨑佳奈",
+          "sourceUrl": "https://www.town.manazuru.kanagawa.jp/material/files/group/38/questions_Dec_2026.pdf",
+          "topic": "空き家対策と現状の課題について"
+        }
+      ],
+      "sourceUrls": [
+        "https://www.town.manazuru.kanagawa.jp/event/2808.html",
+        "https://www.town.manazuru.kanagawa.jp/chosei_gikai/gikai/2266.html",
+        "https://www.town.manazuru.kanagawa.jp/material/files/group/28/kishahappyou22.pdf"
+      ]
+    },
+    {
+      "id": "2027-03-regular-upcoming",
+      "name": "令和9年3月定例会（予定）",
+      "type": "定例会",
+      "status": "upcoming",
+      "overview": "未開催。請願・陳情の受付締切は2027年2月10日17時と公式ページに掲載されている。",
+      "notes": "会期日程は2026年12月15日時点で公式未確認のため日付は空欄。",
+      "bills": [],
+      "questions": [],
+      "sourceUrls": [
+        "https://www.town.manazuru.kanagawa.jp/chosei_gikai/gikai/2775.html"
+      ]
+    }
+  ],
+  "members": [
+    {
+      "faction": "無会派",
+      "name": "天野雅樹",
+      "role": "議長"
+    },
+    {
+      "faction": "無会派",
+      "name": "加藤龍",
+      "role": "副議長"
+    },
+    {
+      "faction": "無会派",
+      "name": "齋藤伸子"
+    },
+    {
+      "faction": "無会派",
+      "name": "木村勇"
+    },
+    {
+      "faction": "無会派",
+      "name": "堀杏奈"
+    },
+    {
+      "faction": "無会派",
+      "name": "村田知章"
+    },
+    {
+      "faction": "無会派",
+      "name": "山﨑佳奈"
+    },
+    {
+      "faction": "無会派",
+      "name": "青木健"
+    },
+    {
+      "faction": "無会派",
+      "name": "田中俊一"
+    },
+    {
+      "faction": "無会派",
+      "name": "海野弘幸"
+    }
+  ],
+  "memberNote": "議員定数10人・現員10人・欠員なし。議長は天野雅樹、副議長は加藤龍で、2025年10月7日現在の議員紹介・会派名簿で確認でき、同日の令和7年第4回臨時会で議長選挙等が予定されていた。会派名簿（2025年10月7日現在）では全10人が無会派。議員紹介では齋藤伸子が日本共産党、田中俊一が公明党、他は無所属とされるが、会派とは別。山﨑佳奈の「﨑」は立の崎。議員任期は4年。前任期は2021年9月30日〜2025年9月29日と公式過去資料にあり、現議員は2025年9月21日執行の町議会議員選挙を経て2025年10月7日現在の名簿で確認できるが、現任期の開始・終了日を公式ページで直接確認できなかったため断定しない。委員会名簿（令和8年9月19日現在）でも同じ10人と議長・副議長を確認できる。",
+  "sources": [
+    {
+      "label": "真鶴町議会 公式サイト",
+      "url": "https://www.town.manazuru.kanagawa.jp/chosei_gikai/gikai/2245.html"
+    },
+    {
+      "label": "議会本会議の日程等について（全会期の議事日程PDF）",
+      "url": "https://www.town.manazuru.kanagawa.jp/event/2808.html"
+    },
+    {
+      "label": "議会だより まなづる（第91〜93号）",
+      "url": "https://www.town.manazuru.kanagawa.jp/chosei_gikai/gikai/2290.html"
+    },
+    {
+      "label": "議会だより第91号（1月臨時会・3月定例会）",
+      "url": "https://www.town.manazuru.kanagawa.jp/material/files/group/38/gikaidayori91.pdf"
+    },
+    {
+      "label": "議会だより第92号（4月臨時会・6月定例会）",
+      "url": "https://www.town.manazuru.kanagawa.jp/material/files/group/38/gikaidayori92.pdf"
+    },
+    {
+      "label": "議会だより第93号（9月定例会）",
+      "url": "https://www.town.manazuru.kanagawa.jp/material/files/group/38/gikaidayori93.pdf"
+    },
+    {
+      "label": "令和8年9月定例会 審議結果",
+      "url": "https://www.town.manazuru.kanagawa.jp/material/files/group/38/result_of_Sep_2026.pdf"
+    },
+    {
+      "label": "町議会における決議",
+      "url": "https://www.town.manazuru.kanagawa.jp/chosei_gikai/gikai/2266.html"
+    },
+    {
+      "label": "令和8年度当初予算記者発表・附属資料",
+      "url": "https://www.town.manazuru.kanagawa.jp/material/files/group/1/20260218kisha.pdf"
+    },
+    {
+      "label": "当初予算附属資料（議会修正後）",
+      "url": "https://www.town.manazuru.kanagawa.jp/material/files/group/1/2026031404.pdf"
+    },
+    {
+      "label": "ハラスメント疑い事案調査特別委員会 調査結果報告書",
+      "url": "https://www.town.manazuru.kanagawa.jp/material/files/group/38/new_final_report_100.pdf"
+    },
+    {
+      "label": "記者発表：第6回定例会の開会について（2026年11月18日）",
+      "url": "https://www.town.manazuru.kanagawa.jp/material/files/group/28/kishahappyou22.pdf"
+    },
+    {
+      "label": "請願・陳情",
+      "url": "https://www.town.manazuru.kanagawa.jp/chosei_gikai/gikai/2775.html"
+    },
+    {
+      "label": "令和8年3月定例会 一般質問通告一覧表",
+      "url": "https://www.town.manazuru.kanagawa.jp/material/files/group/38/2026_Mar_queations.pdf"
+    },
+    {
+      "label": "令和8年6月定例会 一般質問通告一覧表",
+      "url": "https://www.town.manazuru.kanagawa.jp/material/files/group/38/questions_Jun_2026.pdf"
+    },
+    {
+      "label": "令和8年9月定例会 一般質問通告一覧表",
+      "url": "https://www.town.manazuru.kanagawa.jp/material/files/group/38/questions_Sep_2026.pdf"
+    },
+    {
+      "label": "令和8年12月定例会 一般質問通告一覧表",
+      "url": "https://www.town.manazuru.kanagawa.jp/material/files/group/38/questions_Dec_2026.pdf"
+    },
+    {
+      "label": "令和8年12月定例会 一般質問通告書",
+      "url": "https://www.town.manazuru.kanagawa.jp/material/files/group/38/allquestions_Dec_2026.pdf"
+    },
+    {
+      "label": "町議会議員紹介",
+      "url": "https://www.town.manazuru.kanagawa.jp/chosei_gikai/gikai/1519.html"
+    },
+    {
+      "label": "会派名簿",
+      "url": "https://www.town.manazuru.kanagawa.jp/soshiki/gikai/memberofParliament/1401.html"
+    },
+    {
+      "label": "委員会名簿",
+      "url": "https://www.town.manazuru.kanagawa.jp/chosei_gikai/gikai/1521.html"
+    },
+    {
+      "label": "真鶴町議会議員選挙（令和7年9月21日執行）",
+      "url": "https://www.town.manazuru.kanagawa.jp/chosei_gikai/senkyo/3864.html"
+    }
+  ]
+}
